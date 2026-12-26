@@ -3,112 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#eaf7f8">
-<meta name="description" content="Seu universo particular: rotina, progresso, leitura e devocional.">
-<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#dff5f3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Jessiverso 🧚🏼‍♀️</title>
 <style>
-:root{--bg:#f5fbfb;--card:#fff;--ink:#315d63;--muted:#78969a;--accent:#78c4c9;--accent2:#dff2f3;--line:#e4eff0;--shadow:0 8px 24px #315d630d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:88px}
-header{padding:22px 18px 16px;background:linear-gradient(135deg,#e5f5f6,#f7fbfb);border-bottom:1px solid var(--line)}
-.top{display:flex;align-items:center;justify-content:space-between}.brand{font-size:26px;font-weight:800;letter-spacing:-.8px}.tag{font-size:12px;color:var(--muted);margin-top:3px}.spark{font-size:29px}
-main{max-width:720px;margin:auto;padding:16px}h1{font-size:22px;margin:8px 0 4px}h2{font-size:17px;margin:0 0 12px}p{line-height:1.5}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
-.eyebrow{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:700}.big{font-size:32px;font-weight:800;margin:5px 0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{border:1px solid var(--line);background:#fff;border-radius:18px;padding:15px;text-align:left;color:var(--ink);min-height:104px}
-.tile .emoji{font-size:25px;display:block;margin-bottom:8px}.tile b{display:block;font-size:14px}.tile small{display:block;color:var(--muted);margin-top:4px;font-size:11px}
-button,input,textarea,select{font:inherit}button{cursor:pointer}.primary{background:var(--accent);color:#173f44;border:0;border-radius:13px;padding:11px 14px;font-weight:700}
-.secondary{background:var(--accent2);color:var(--ink);border:0;border-radius:12px;padding:10px 12px;font-weight:650}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.progress{height:9px;background:#eaf1f1;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:#69b9b5;border-radius:20%;width:0}
-.item{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}
-.item input[type=checkbox]{width:19px;height:19px;accent-color:#65b6b3}
-input[type=text],input[type=number],input[type=date],input[type=url],textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;background:#fbfefe;color:var(--ink);margin:6px 0 10px}
-textarea{min-height:85px;resize:vertical}nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));z-index:5}
-nav button{border:0;background:transparent;color:var(--muted);font-size:10px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px}nav button span{font-size:20px}nav button.active{color:#398d94;font-weight:800}
-.hidden{display:none!important}.muted{color:var(--muted);font-size:13px}.pill{background:var(--accent2);border-radius:30px;padding:5px 9px;font-size:11px}
-footer{text-align:center;color:var(--muted);font-size:11px;padding:22px}.book{display:flex;gap:12px;align-items:center}.cover{width:58px;height:78px;object-fit:cover;border-radius:8px;background:var(--accent2);border:1px solid var(--line);flex-shrink:0}.book-info{min-width:0;flex:1}.book-info b{display:block}.book-info small{display:block;color:var(--muted);margin-top:3px}.danger{color:#a35c67;background:#f9e9ec;border:0;border-radius:10px;padding:8px 10px}
+:root{--bg:#f4fbfa;--card:#fff;--ink:#24434a;--muted:#718b90;--blue:#8bcbd0;--deep:#397e88;--pale:#e3f5f3;--line:#e2eeee;--pink:#f8e8ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:30px 20px 20px;background:linear-gradient(145deg,#e7f7f5,#d9eff3);border-radius:0 0 28px 28px}
+h1{font-size:29px;margin:0 0 5px;color:#326f79}header p{margin:0;color:#64858a;font-size:14px}
+main{padding:16px 15px 100px;max-width:760px;margin:auto}
+nav{display:flex;gap:8px;overflow:auto;padding:12px 15px;position:sticky;top:0;background:rgba(244,251,250,.96);z-index:5}
+nav button{border:0;border-radius:20px;padding:10px 14px;background:#e5f1f1;color:#47747a;white-space:nowrap;font-weight:600}
+nav button.active{background:var(--deep);color:white}
+section{display:none}section.active{display:block}
+h2{font-size:21px;margin:12px 0;color:#356f78}h3{font-size:16px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:16px;margin:12px 0;box-shadow:0 5px 18px #397e880b}
+.muted{color:var(--muted);font-size:13px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stat{background:var(--pale);padding:13px;border-radius:15px}.stat b{display:block;font-size:23px;color:var(--deep)}.stat span{font-size:12px;color:#64858a}
+input,textarea,select{width:100%;border:1px solid #d7e7e7;border-radius:12px;padding:12px;margin:5px 0 10px;background:#fcffff;color:var(--ink);font:inherit}
+textarea{min-height:90px;resize:vertical}label{font-size:13px;font-weight:600;color:#58777d}
+button.primary{background:var(--deep);color:white;border:0;border-radius:13px;padding:12px 16px;font-weight:700}
+button.soft{background:var(--pale);color:var(--deep);border:0;border-radius:12px;padding:9px 12px;font-weight:600}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.row>*{flex:1}
+.book{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}.cover{width:52px;height:70px;border-radius:8px;background:var(--pale);object-fit:cover;display:flex;align-items:center;justify-content:center;color:var(--deep);font-size:22px;flex-shrink:0}
+.bookinfo{flex:1;min-width:0}.bookinfo b{display:block}.bookinfo small{color:var(--muted)}
+progress{width:100%;height:8px;accent-color:var(--deep)}
+.entry{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.empty{padding:16px;text-align:center;color:var(--muted);font-size:14px}
+footer{text-align:center;color:#8aa3a6;font-size:12px;padding:20px}
 </style>
 </head>
 <body>
-<header><div class="top"><div><div class="brand">Jessiverso <span style="font-size:19px">🧚🏼‍♀️</span></div><div class="tag">Seu universo particular.</div></div><div class="spark">🩵</div></div></header>
+<header><h1>Jessiverso 🧚🏼‍♀️</h1><p>Um cantinho só seu, para florescer no seu ritmo. 🩵</p></header>
+<nav id="nav">
+<button class="active" data-tab="inicio">Início</button>
+<button data-tab="leitura">Minha Leitura</button>
+<button data-tab="devocional">Meu Devocional</button>
+<button data-tab="diario">Meu Diário</button>
+<button data-tab="desejos">Desejos</button>
+</nav>
 <main>
-<section id="home">
-<h1>Seu cantinho, seu ritmo ✨</h1><p class="muted" id="today"></p>
-<div class="card"><div class="eyebrow">Meu progresso de hoje</div><div class="row"><div class="big" id="dailyPct">0%</div><span class="pill" id="dailyCount">0 de 0 concluídos</span></div><div class="progress"><span id="dailyBar"></span></div><div class="muted">Pequenos passos também são evolução. 🌱</div></div>
-<h2>Meu universo</h2>
-<div class="grid">
-<button class="tile" data-go="progress"><span class="emoji">🌱</span><b>Progresso diário</b><small>Hábitos e tarefas</small></button>
-<button class="tile" data-go="challenges"><span class="emoji">🏆</span><b>Desafios</b><small>Metas do seu jeito</small></button>
-<button class="tile" data-go="reading"><span class="emoji">📚</span><b>Minha Leitura</b><small>Estante e páginas lidas</small></button>
-<button class="tile" data-go="devotional"><span class="emoji">🕊️</span><b>Meu Devocional</b><small>Sua jornada bíblica</small></button>
-<button class="tile" data-go="selfcare"><span class="emoji">🌷</span><b>Saúde e autocuidado</b><small>Cuide de você</small></button>
-<button class="tile" data-go="wishes"><span class="emoji">🛍️</span><b>Lista de desejos</b><small>Ideias e vontades</small></button>
-<button class="tile" data-go="birthdays"><span class="emoji">🎂</span><b>Aniversários</b><small>Pessoas especiais</small></button>
-<button class="tile" data-go="recipes"><span class="emoji">🍓</span><b>Receitas e alimentação</b><small>Seu caderninho</small></button>
-<button class="tile" data-go="notes"><span class="emoji">💖</span><b>Meu diário</b><small>Memórias e pensamentos</small></button>
-</div></section>
-<section id="progress" class="hidden"><h1>Progresso diário 🌱</h1><p class="muted">Marque o que fizer. Sua evolução é sua, sem cobrança.</p><div class="card"><div class="row"><h2>Meu checklist</h2><button class="secondary" id="resetDay">Desmarcar tudo</button></div><div id="habits"></div><div class="row"><input id="newHabit" type="text" placeholder="Adicionar hábito ou tarefa"><button class="primary" id="addHabit">Adicionar</button></div></div></section>
-<section id="challenges" class="hidden"><h1>Central de desafios 🏆</h1><p class="muted">Crie metas possíveis e comemore cada avanço.</p><div class="card"><h2>Novo desafio</h2><input id="challengeName" type="text" placeholder="Ex.: Fazer 5 treinos esta semana"><div class="row"><div style="flex:1"><label class="muted">Meta total</label><input id="challengeGoal" type="number" min="1" value="5"></div><div style="flex:1"><label class="muted">Unidade</label><input id="challengeUnit" type="text" placeholder="treinos"></div></div><button class="primary" id="addChallenge">Criar desafio</button></div><div id="challengeList"></div></section>
-
-<section id="reading" class="hidden">
-<h1>Minha Leitura 📚</h1><p class="muted">Um cantinho só para seus livros. Esta área é independente do Devocional.</p>
-<div class="grid">
-<div class="card"><div class="eyebrow">Páginas lidas</div><div class="big" id="pagesTotal">0</div></div>
-<div class="card"><div class="eyebrow">Livros concluídos</div><div class="big" id="booksFinished">0</div></div>
-<div class="card"><div class="eyebrow">Sequência atual</div><div class="big" id="readingStreak">0 dias</div></div>
-<div class="card"><div class="eyebrow">Na estante</div><div class="big" id="booksTotal">0</div></div>
+<section id="inicio" class="active">
+<h2>Seu cantinho de hoje ✨</h2>
+<div class="card"><h3>Que bom ter você aqui!</h3><p class="muted">Pequenos passos também fazem parte de grandes jornadas.</p></div>
+<div class="stats">
+<div class="stat"><b id="homeBooks">0</b><span>livros na estante</span></div>
+<div class="stat"><b id="homePages">0</b><span>páginas lidas</span></div>
+<div class="stat"><b id="homeDays">0</b><span>dias de leitura</span></div>
+<div class="stat"><b id="homeNotes">0</b><span>registros devocionais</span></div>
 </div>
-<div class="card"><h2>Registrar um livro</h2>
-<label class="muted">Título</label><input id="bookTitle" type="text" placeholder="Nome do livro">
-<label class="muted">Autor</label><input id="bookAuthor" type="text" placeholder="Nome do autor">
-<label class="muted">Quantidade de páginas</label><input id="bookPages" type="number" min="1" placeholder="Ex.: 320">
-<label class="muted">Link da capa (opcional)</label><input id="bookCover" type="url" placeholder="https://...">
-<button class="primary" id="addBook">Adicionar à estante</button>
-</div>
-<div class="card"><h2>Registrar leitura</h2><label class="muted">Livro</label><select id="logBook"><option value="">Escolha um livro</option></select><label class="muted">Páginas lidas hoje</label><input id="pagesToday" type="number" min="1" placeholder="Ex.: 20"><button class="primary" id="logReading">Salvar leitura de hoje</button><p class="muted" id="readingMessage"></p></div>
-<div class="card"><h2>Minha estante</h2><div id="bookShelf" class="muted">Sua estante ainda está vazia. Adicione seu primeiro livro! 🩵</div></div>
+<div class="card"><h3>Um lembrete carinhoso 🩵</h3><p class="muted">Não precisa fazer tudo hoje. Escolha uma pequena coisa e comece por ela.</p></div>
 </section>
 
-<section id="devotional" class="hidden"><h1>Meu Devocional 🕊️</h1><p class="muted">Um encontro diário com Deus, no seu tempo.</p><div class="card"><div class="eyebrow">Minha jornada bíblica</div><h2>Bíblia inteira em 2027</h2><div class="row"><strong>66 livros · NVI</strong><span class="pill">Plano cronológico</span></div><p class="muted">O roteiro anual completo será integrado aqui. Por enquanto, você já pode registrar sua leitura e suas reflexões.</p><label class="muted">Leitura de hoje</label><input id="bibleReading" type="text" placeholder="Ex.: Gênesis 1–3"><label class="muted">O que aprendi?</label><textarea id="bibleReflection" placeholder="Registre uma reflexão..."></textarea><label class="muted">Minha oração</label><textarea id="biblePrayer" placeholder="Escreva sua oração..."></textarea><button class="primary" id="saveDevotional">Salvar meu momento</button><p class="muted" id="devotionalSaved"></p></div><div class="card"><h2>Minha caminhada</h2><div class="big" id="readingDays">0 dias</div><div class="muted">Dias de leitura bíblica registrados neste aparelho.</div></div></section>
-<section id="selfcare" class="hidden"><h1>Saúde e autocuidado 🌷</h1><div class="card"><h2>Meu cuidado de hoje</h2><textarea id="selfcareText" placeholder="Como quero cuidar de mim hoje?"></textarea><button class="primary" data-save="selfcareText">Salvar</button></div></section>
-<section id="wishes" class="hidden"><h1>Lista de desejos 🛍️</h1><div class="card"><input id="wishInput" type="text" placeholder="O que você deseja?"><button class="primary" id="addWish">Adicionar à lista</button><div id="wishList"></div></div></section>
-<section id="birthdays" class="hidden"><h1>Agenda de aniversários 🎂</h1><div class="card"><input id="birthdayName" type="text" placeholder="Nome"><label class="muted">Data do aniversário</label><input id="birthdayDate" type="date"><button class="primary" id="addBirthday">Salvar aniversário</button><div id="birthdayList"></div></div></section>
-<section id="recipes" class="hidden"><h1>Receitas e alimentação 🍓</h1><div class="card"><input id="recipeName" type="text" placeholder="Nome da receita"><textarea id="recipeText" placeholder="Ingredientes e modo de preparo"></textarea><button class="primary" id="addRecipe">Guardar receita</button><div id="recipeList"></div></div></section>
-<section id="notes" class="hidden"><h1>Meu diário 💖</h1><div class="card"><textarea id="diaryText" placeholder="O que você quer guardar de hoje?"></textarea><button class="primary" id="saveDiary">Salvar lembrança</button><div id="diaryList"></div></div></section>
-<footer>Feito com carinho para o seu Jessiverso 🩵</footer>
+<section id="leitura">
+<h2>Minha Leitura 📚</h2>
+<p class="muted">Sua vida literária, separada do seu devocional.</p>
+<div class="stats">
+<div class="stat"><b id="totalPages">0</b><span>páginas lidas</span></div>
+<div class="stat"><b id="finishedBooks">0</b><span>livros concluídos</span></div>
+<div class="stat"><b id="streak">0</b><span>dias seguidos</span></div>
+<div class="stat"><b id="bookCount">0</b><span>livros cadastrados</span></div>
+</div>
+<div class="card">
+<h3>Adicionar livro à estante</h3>
+<label for="bookTitle">Título</label><input id="bookTitle" placeholder="Nome do livro">
+<label for="bookAuthor">Autora/autor</label><input id="bookAuthor" placeholder="Nome da autora ou autor">
+<div class="row">
+<div><label for="bookTotal">Total de páginas</label><input id="bookTotal" type="number" min="1" placeholder="Ex.: 320"></div>
+<div><label for="bookCover">Link da capa (opcional)</label><input id="bookCover" placeholder="https://..."></div>
+</div>
+<button class="primary" id="addBook">Adicionar à estante</button>
+</div>
+<div class="card"><h3>Minha estante</h3><div id="shelf" class="empty">Sua estante está esperando o primeiro livro. 🩵</div></div>
+<div class="card">
+<h3>Registrar leitura</h3>
+<label for="readingBook">Livro</label><select id="readingBook"><option value="">Escolha um livro</option></select>
+<div class="row">
+<div><label for="pagesRead">Páginas lidas hoje</label><input id="pagesRead" type="number" min="1" placeholder="Ex.: 20"></div>
+<div><label for="readDate">Data</label><input id="readDate" type="date"></div>
+</div>
+<button class="primary" id="addReading">Salvar leitura</button>
+</div>
+<div class="card"><h3>Histórico de leitura</h3><div id="readingHistory" class="empty">Seus registros aparecerão aqui.</div></div>
+</section>
+
+<section id="devocional">
+<h2>Meu Devocional 🌿</h2>
+<p class="muted">Um espaço para registrar sua caminhada com Deus. Os registros daqui não se misturam com os livros da sua estante.</p>
+<div class="card">
+<h3>Meu registro de hoje</h3>
+<label for="bibleReading">Leitura bíblica</label><input id="bibleReading" placeholder="Ex.: Gênesis 1–3">
+<label for="reflection">O que ficou no meu coração?</label><textarea id="reflection" placeholder="Escreva sua reflexão..."></textarea>
+<label for="prayer">Minha oração</label><textarea id="prayer" placeholder="Escreva sua oração..."></textarea>
+<button class="primary" id="saveDevotional">Salvar devocional</button>
+</div>
+<div class="card"><h3>Minha caminhada</h3><div class="stats"><div class="stat"><b id="devotionalCount">0</b><span>registros salvos</span></div><div class="stat"><b id="prayerCount">0</b><span>orações registradas</span></div></div><div id="devotionalHistory" class="empty">Seus registros aparecerão aqui.</div></div>
+<div class="card"><h3>Plano bíblico anual</h3><p class="muted">A próxima etapa será integrar o plano cronológico dos 66 livros na NVI, organizado para começar em 1º de janeiro, com acompanhamento diário. Este espaço ficará reservado para ele.</p></div>
+</section>
+
+<section id="diario"><h2>Meu Diário ✍🏼</h2><div class="card"><label for="diaryText">O que você quer guardar de hoje?</label><textarea id="diaryText" placeholder="Pode escrever livremente..."></textarea><button class="primary" id="saveDiary">Guardar no diário</button></div><div class="card"><div id="diaryHistory" class="empty">Seu diário começa quando você quiser.</div></div></section>
+<section id="desejos"><h2>Lista de desejos ⭐</h2><div class="card"><label for="wishText">Quero muito...</label><input id="wishText" placeholder="Escreva um desejo"><button class="primary" id="addWish">Adicionar desejo</button></div><div class="card"><div id="wishHistory" class="empty">Seus desejos vão aparecer aqui.</div></div></section>
+<footer>Feito com carinho no seu Jessiverso 🩵</footer>
 </main>
-<nav><button class="active" data-go="home"><span>🏡</span>Início</button><button data-go="progress"><span>🌱</span>Progresso</button><button data-go="reading"><span>📚</span>Leitura</button><button data-go="devotional"><span>🕊️</span>Devocional</button><button data-go="notes"><span>💖</span>Diário</button></nav>
 <script>
-const KEY='jessiverso-v1';
-const defaults={habits:['Beber água 💧','Fazer atividade física 🏃🏻‍♀️','Cuidar da alimentação 🥗','Rotina de autocuidado 🧴','Organizar minhas tarefas 📚','Ter um momento para mim 💗'],checks:{},challenges:[],wishes:[],birthdays:[],recipes:[],diary:[],devotional:[],books:[],bookLogs:[]};
-let data;try{data={...defaults,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){data={...defaults}}
-const save=()=>localStorage.setItem(KEY,JSON.stringify(data));
-const todayKey=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-document.getElementById('today').textContent=new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-function show(id){document.querySelectorAll('main section').forEach(s=>s.classList.toggle('hidden',s.id!==id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.go===id));if(id==='home')updateProgress();if(id==='progress')renderHabits();if(id==='challenges')renderChallenges();if(id==='wishes')renderWishes();if(id==='birthdays')renderBirthdays();if(id==='recipes')renderRecipes();if(id==='notes')renderDiary();if(id==='devotional')renderDevotional();if(id==='reading')renderReading();window.scrollTo(0,0)}
-document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
-function updateProgress(){let done=data.habits.filter((_,i)=>data.checks[todayKey()]?.[i]).length,total=data.habits.length,p=total?Math.round(done/total*100):0;document.getElementById('dailyPct').textContent=p+'%';document.getElementById('dailyCount').textContent=`${done} de ${total} concluídos`;document.getElementById('dailyBar').style.width=p+'%'}
-function renderHabits(){let root=document.getElementById('habits');root.innerHTML='';data.checks[todayKey()]??={};data.habits.forEach((h,i)=>{let row=document.createElement('label');row.className='item';let cb=document.createElement('input');cb.type='checkbox';cb.checked=!!data.checks[todayKey()][i];cb.onchange=()=>{data.checks[todayKey()][i]=cb.checked;save();updateProgress()};let span=document.createElement('span');span.textContent=h;row.append(cb,span);root.append(row)});updateProgress()}
-document.getElementById('addHabit').onclick=()=>{let v=document.getElementById('newHabit').value.trim();if(v){data.habits.push(v);document.getElementById('newHabit').value='';save();renderHabits()}};
-document.getElementById('resetDay').onclick=()=>{data.checks[todayKey()]={};save();renderHabits()};
-document.getElementById('addChallenge').onclick=()=>{let n=document.getElementById('challengeName').value.trim(),g=Number(document.getElementById('challengeGoal').value),u=document.getElementById('challengeUnit').value.trim()||'etapas';if(n&&g>0){data.challenges.push({n,g,u,c:0});save();document.getElementById('challengeName').value='';renderChallenges()}};
-function renderChallenges(){let root=document.getElementById('challengeList');root.innerHTML='';data.challenges.forEach(c=>{let box=document.createElement('div');box.className='card';let pct=Math.min(100,Math.round(c.c/c.g*100));box.innerHTML=`<div class="row"><b></b><span class="pill">${pct===100?'Concluído 🎉':'Em andamento'}</span></div><div class="big">${c.c}/${c.g} ${esc(c.u)}</div><div class="progress"><span style="width:${pct}%"></span></div>`;box.querySelector('b').textContent=c.n;let btn=document.createElement('button');btn.className='secondary';btn.textContent='+ Registrar progresso';btn.disabled=c.c>=c.g;btn.onclick=()=>{c.c=Math.min(c.g,c.c+1);save();renderChallenges()};box.append(btn);root.append(box)})}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-document.getElementById('addWish').onclick=()=>{let v=document.getElementById('wishInput').value.trim();if(v){data.wishes.push(v);document.getElementById('wishInput').value='';save();renderWishes()}};
-function renderWishes(){let r=document.getElementById('wishList');r.innerHTML='';data.wishes.forEach(x=>{let p=document.createElement('p');p.textContent='♡ '+x;r.append(p)})}
-document.getElementById('addBirthday').onclick=()=>{let n=document.getElementById('birthdayName').value.trim(),d=document.getElementById('birthdayDate').value;if(n&&d){data.birthdays.push({n,d});save();renderBirthdays();document.getElementById('birthdayName').value=''}};
-function renderBirthdays(){let r=document.getElementById('birthdayList');r.innerHTML='';data.birthdays.sort((a,b)=>a.d.slice(5).localeCompare(b.d.slice(5))).forEach(x=>{let p=document.createElement('p');p.textContent='🎂 '+x.n+' · '+new Date(x.d+'T12:00:00').toLocaleDateString('pt-BR');r.append(p)})}
-document.getElementById('addRecipe').onclick=()=>{let n=document.getElementById('recipeName').value.trim(),t=document.getElementById('recipeText').value.trim();if(n){data.recipes.push({n,t});save();renderRecipes();document.getElementById('recipeName').value='';document.getElementById('recipeText').value=''}};
-function renderRecipes(){let r=document.getElementById('recipeList');r.innerHTML='';data.recipes.forEach(x=>{let d=document.createElement('div');d.className='item';let p=document.createElement('p');p.textContent=x.n+(x.t?' · '+x.t:'');d.append(p);r.append(d)})}
-document.getElementById('saveDiary').onclick=()=>{let v=document.getElementById('diaryText').value.trim();if(v){data.diary.unshift({d:todayKey(),v});save();document.getElementById('diaryText').value='';renderDiary()}};
-function renderDiary(){let r=document.getElementById('diaryList');r.innerHTML='';data.diary.forEach(x=>{let d=document.createElement('div');d.className='card';let p=document.createElement('p');p.textContent=x.v;let sm=document.createElement('small');sm.className='muted';sm.textContent=x.d;d.append(sm,p);r.append(d)})}
-document.getElementById('saveDevotional').onclick=()=>{let x={d:todayKey(),reading:document.getElementById('bibleReading').value,reflection:document.getElementById('bibleReflection').value,prayer:document.getElementById('biblePrayer').value};if(x.reading||x.reflection||x.prayer){data.devotional.unshift(x);save();renderDevotional();document.getElementById('devotionalSaved').textContent='Seu momento foi salvo neste aparelho. 🩵'}};
-function renderDevotional(){document.getElementById('readingDays').textContent=data.devotional.length+' registros'}
-document.getElementById('addBook').onclick=()=>{let title=document.getElementById('bookTitle').value.trim(),author=document.getElementById('bookAuthor').value.trim(),pages=Number(document.getElementById('bookPages').value),cover=document.getElementById('bookCover').value.trim();if(!title||!author||pages<1){alert('Preencha título, autor e quantidade de páginas.');return}data.books.push({id:Date.now(),title,author,pages,cover,read:0,status:'Lendo'});save();['bookTitle','bookAuthor','bookPages','bookCover'].forEach(id=>document.getElementById(id).value='');renderReading()};
-document.getElementById('logReading').onclick=()=>{let id=Number(document.getElementById('logBook').value),pages=Number(document.getElementById('pagesToday').value),book=data.books.find(b=>b.id===id);if(!book||pages<1){alert('Escolha um livro e informe as páginas lidas.');return}let remaining=book.pages-book.read,added=Math.min(pages,remaining);if(added<=0){alert('Esse livro já foi concluído!');return}book.read+=added;data.bookLogs.push({date:todayKey(),pages:added,bookId:id});if(book.read>=book.pages)book.status='Concluído';save();document.getElementById('pagesToday').value='';document.getElementById('readingMessage').textContent=`Leitura salva: ${added} página(s). 🩵`;renderReading()};
-function renderReading(){let total=data.bookLogs.reduce((s,x)=>s+x.pages,0),finished=data.books.filter(b=>b.status==='Concluído').length;let dates=[...new Set(data.bookLogs.map(x=>x.date))].sort().reverse(),streak=0;if(dates.length){let d=new Date(todayKey()+'T12:00:00');if(dates[0]!==todayKey())d.setDate(d.getDate()-1);for(let date of dates){let expected=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');if(date!==expected)break;streak++;d.setDate(d.getDate()-1)}}document.getElementById('pagesTotal').textContent=total;document.getElementById('booksFinished').textContent=finished;document.getElementById('readingStreak').textContent=streak+' dias';document.getElementById('booksTotal').textContent=data.books.length;let select=document.getElementById('logBook');select.innerHTML='<option value="">Escolha um livro</option>';data.books.filter(b=>b.status!=='Concluído').forEach(b=>{let o=document.createElement('option');o.value=b.id;o.textContent=b.title;select.append(o)});let shelf=document.getElementById('bookShelf');shelf.innerHTML='';if(!data.books.length){shelf.textContent='Sua estante ainda está vazia. Adicione seu primeiro livro! 🩵';return}data.books.forEach(b=>{let item=document.createElement('div');item.className='item book';let img=document.createElement('img');img.className='cover';img.alt='Capa de '+b.title;img.src=b.cover||'';img.onerror=()=>{img.removeAttribute('src');img.style.background='linear-gradient(145deg,#dff2f3,#f5fbfb)'};let info=document.createElement('div');info.className='book-info';let name=document.createElement('b');name.textContent=b.title;let author=document.createElement('small');author.textContent=b.author;let status=document.createElement('small');status.textContent=`${b.read}/${b.pages} páginas · ${b.status}`;let bar=document.createElement('div');bar.className='progress';let fill=document.createElement('span');fill.style.width=Math.min(100,b.read/b.pages*100)+'%';bar.append(fill);info.append(name,author,status,bar);item.append(img,info);shelf.append(item)})}
-document.querySelectorAll('[data-save]').forEach(b=>b.onclick=()=>{save();b.textContent='Salvo ✓';setTimeout(()=>b.textContent='Salvar',1300)});
-if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
-updateProgress();
+const $=id=>document.getElementById(id);
+const load=(key, fallback=[])=>{try{return JSON.parse(localStorage.getItem('jessiverso-v2-'+key))??fallback}catch(e){return fallback}};
+const save=(key,value)=>localStorage.setItem('jessiverso-v2-'+key,JSON.stringify(value));
+let books=load('books'), logs=load('logs'), devotionals=load('devotionals'), diary=load('diary'), wishes=load('wishes');
+$('readDate').value=new Date().toISOString().slice(0,10);
+document.querySelectorAll('nav button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));document.querySelectorAll('main section').forEach(s=>s.classList.remove('active'));btn.classList.add('active');$(btn.dataset.tab).classList.add('active')}));
+function render(){
+const pages=logs.reduce((s,l)=>s+Number(l.pages||0),0);
+$('totalPages').textContent=pages;$('finishedBooks').textContent=books.filter(b=>b.read>=b.total).length;$('bookCount').textContent=books.length;$('homeBooks').textContent=books.length;$('homePages').textContent=pages;$('homeNotes').textContent=devotionals.length;$('devotionalCount').textContent=devotionals.length;$('prayerCount').textContent=devotionals.filter(d=>d.prayer).length;
+const dates=[...new Set(logs.map(l=>l.date))].sort().reverse();let streak=0;if(dates.length){let d=new Date();d.setHours(0,0,0,0);let today=d.toISOString().slice(0,10);if(!dates.includes(today))d.setDate(d.getDate()-1);while(dates.includes(d.toISOString().slice(0,10))){streak++;d.setDate(d.getDate()-1)}}$('streak').textContent=streak;$('homeDays').textContent=dates.length;
+$('shelf').innerHTML=books.length?books.map(b=>`<div class="book"><div class="cover">${b.cover?`<img src="${esc(b.cover)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:8px">`:'📖'}</div><div class="bookinfo"><b>${esc(b.title)}</b><small>${esc(b.author||'Autoria não informada')} · ${b.read}/${b.total} páginas</small><progress max="${b.total}" value="${Math.min(b.read,b.total)}"></progress></div><button class="soft" data-delete-book="${b.id}">Excluir</button></div>`).join(''):'<div class="empty">Sua estante está esperando o primeiro livro. 🩵</div>';
+$('readingBook').innerHTML='<option value="">Escolha um livro</option>'+books.map(b=>`<option value="${b.id}">${esc(b.title)}</option>`).join('');
+$('readingHistory').innerHTML=logs.length?[...logs].reverse().map(l=>`<div class="entry"><b>${esc(l.title)}</b> · ${l.pages} páginas <span class="muted">(${l.date})</span></div>`).join(''):'<div class="empty">Seus registros aparecerão aqui.</div>';
+$('devotionalHistory').innerHTML=devotionals.length?[...devotionals].reverse().map(d=>`<div class="entry"><b>${d.date} · ${esc(d.reading)}</b><p>${esc(d.reflection)}</p>${d.prayer?`<p><b>Oração:</b> ${esc(d.prayer)}</p>`:''}</div>`).join(''):'<div class="empty">Seus registros aparecerão aqui.</div>';
+$('diaryHistory').innerHTML=diary.length?[...diary].reverse().map(d=>`<div class="entry"><b>${d.date}</b><p>${esc(d.text)}</p></div>`).join(''):'<div class="empty">Seu diário começa quando você quiser.</div>';
+$('wishHistory').innerHTML=wishes.length?wishes.map((w,i)=>`<div class="entry">⭐ ${esc(w)} <button class="soft" data-delete-wish="${i}">Remover</button></div>`).join(''):'<div class="empty">Seus desejos vão aparecer aqui.</div>';
+}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('addBook').onclick=()=>{let title=$('bookTitle').value.trim(),total=Number($('bookTotal').value);if(!title||!total||total<1){alert('Preencha o título e o total de páginas.');return}books.push({id:Date.now(),title,author:$('bookAuthor').value.trim(),total,read:0,cover:$('bookCover').value.trim()});save('books',books);['bookTitle','bookAuthor','bookTotal','bookCover'].forEach(id=>$(id).value='');render()};
+$('addReading').onclick=()=>{let id=Number($('readingBook').value),pages=Number($('pagesRead').value),book=books.find(b=>b.id===id),date=$('readDate').value;if(!book||!pages||pages<1||!date){alert('Escolha um livro, informe as páginas e a data.');return}logs.push({id,title:book.title,pages,date});book.read+=pages;save('books',books);save('logs',logs);$('pagesRead').value='';render()};
+$('saveDevotional').onclick=()=>{let reading=$('bibleReading').value.trim(),reflection=$('reflection').value.trim(),prayer=$('prayer').value.trim();if(!reading&&!reflection&&!prayer){alert('Escreva algo antes de salvar.');return}devotionals.push({date:new Date().toLocaleDateString('pt-BR'),reading,reflection,prayer});save('devotionals',devotionals);['bibleReading','reflection','prayer'].forEach(id=>$(id).value='');render()};
+$('saveDiary').onclick=()=>{let text=$('diaryText').value.trim();if(!text)return;diary.push({date:new Date().toLocaleDateString('pt-BR'),text});save('diary',diary);$('diaryText').value='';render()};
+$('addWish').onclick=()=>{let w=$('wishText').value.trim();if(!w)return;wishes.push(w);save('wishes',wishes);$('wishText').value='';render()};
+document.addEventListener('click',e=>{if(e.target.dataset.deleteBook){books=books.filter(b=>b.id!==Number(e.target.dataset.deleteBook));save('books',books);render()}if(e.target.dataset.deleteWish!==undefined){wishes.splice(Number(e.target.dataset.deleteWish),1);save('wishes',wishes);render()}});
+render();
 </script>
-</body></html>
+</body>
+</html>
