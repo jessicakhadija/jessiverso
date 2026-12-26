@@ -1,0 +1,19 @@
+JESSIVERSO 🧚🏼‍♀️🩵
+Primeira versão inicial do projeto.
+
+Arquivos:
+- index.html: interface e funcionalidades iniciais
+- manifest.webmanifest: configuração de instalação como PWA
+- sw.js: cache básico para funcionamento offline após a primeira visita
+
+Como testar:
+1. Publique os arquivos em um serviço de hospedagem estática com HTTPS.
+2. Abra o endereço no Safari do iPhone.
+3. Toque em Compartilhar > Adicionar à Tela de Início.
+
+Importante:
+- Os dados ficam no armazenamento local do navegador/aparelho.
+- Não há conta, servidor ou sincronização entre aparelhos nesta versão.
+- Limpar os dados do Safari pode apagar os registros.
+- O plano bíblico cronológico completo de 365 dias ainda será montado e integrado; esta versão contém a área de registro devocional, não o calendário completo.
+- Projeto inicial, ainda em desenvolvimento.

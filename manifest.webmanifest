@@ -1,0 +1,9 @@
+{
+  "name": "Jessiverso",
+  "short_name": "Jessiverso",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5fbfb",
+  "theme_color": "#eaf7f8",
+  "icons": []
+}
